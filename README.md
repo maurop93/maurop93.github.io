@@ -1,3 +1,3 @@
 # Sito di fastCert
 
-Home page e informativa sulla privacy di fastCert, pubblicate con GitHub Pages.
+Home page, informativa sulla privacy e termini di servizio di fastCert, pubblicate con GitHub Pages.
